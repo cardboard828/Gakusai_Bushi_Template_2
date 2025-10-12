@@ -1,10 +1,10 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.8.7)  12 OCT 2025 18:46
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.8.7)  12 OCT 2025 19:09
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/Users/yuichimori/Gakusai_bushi_template/main.tex
-(/Users/yuichimori/Gakusai_bushi_template/main.tex
+**/Users/yuichimori/Gakusai_Bushi_Template_2/main.tex
+(/Users/yuichimori/Gakusai_Bushi_Template_2/main.tex
 pLaTeX2e <2023-02-14>+1, based on
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -938,7 +938,7 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 
 ] (./Articles/articles_style.tex
 \c@hoge=\count376
-(./Header/section_subsection.tex))
+(./Header/part_title_2.tex))
 LaTeX Font Info:    Font shape `JT1/hmc/m/n' will be
 (Font)              scaled to size 19.17792pt on input line 25.
 LaTeX Font Info:    Font shape `JY1/hmc/m/n' will be
@@ -957,17 +957,24 @@ LaTeX Font Info:    Font shape `JY1/hgt/m/n' will be
 
 ]
 
-[2] (./Articles/combine/Combine_sample.tex (./Header/only_pages.tex)
+[2] (./Articles/combine/Combine_sample.tex
 LaTeX Font Info:    Font shape `JT1/hmc/m/n' will be
-(Font)              scaled to size 15.9785pt on input line 13.
+(Font)              scaled to size 15.9785pt on input line 12.
 LaTeX Font Info:    Font shape `JY1/hmc/m/n' will be
-(Font)              scaled to size 15.9785pt on input line 13.
+(Font)              scaled to size 15.9785pt on input line 12.
 
-Overfull \hbox (0.18481pt too wide) in paragraph at lines 13--13
+Overfull \hbox (0.18481pt too wide) in paragraph at lines 12--12
  |[]  
  []
 
 (./Articles/sample/sample.tex
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
@@ -1006,26 +1013,47 @@ LaTeX Font Info:    Font shape `JY1/hmc/m/n' will be
 
 
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
-
-[4]
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 4.80005pt, for example:
 (fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
-[5])) (./Articles/combine/Combine_sample2.tex (./Header/section_subsection.tex)
+[4]
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
+
+[5])) (./Articles/combine/Combine_sample2.tex
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
 [6]
-Overfull \hbox (0.18481pt too wide) in paragraph at lines 13--13
+Overfull \hbox (0.18481pt too wide) in paragraph at lines 12--12
  |[]  
  []
 
@@ -1037,6 +1065,13 @@ LaTeX Font Info:    Font shape `JY1/hgt/m/n' will be
 
 
 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 4.80005pt, for example:
 (fancyhdr)                \setlength{\footskip}{4.80005pt}.
@@ -1046,11 +1081,25 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 ]
 
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
 [8]))
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
@@ -1060,9 +1109,16 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 [9]
 
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
 [10]
 
@@ -1070,12 +1126,19 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 
 ]
 
-[12] (./Articles/combine/Combine_sample3.tex (./Header/section_subsection.tex)
+[12] (./Articles/combine/Combine_sample3.tex
 Overfull \hbox (0.18481pt too wide) in paragraph at lines 12--12
  |[]  
  []
 
 (./Articles/sample3/sample3.tex
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
@@ -1090,11 +1153,25 @@ File: Articles/sample3/SampleTitle.png Graphic file (type bmp)
 
 
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
 [14]
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 16.0pt, for example:
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
 
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
@@ -1111,9 +1188,16 @@ LaTeX Font Info:    Font shape `JY1/hmc/bx/n' will be
 ))
 
 
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
 (fancyhdr)                Make it at least 16.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{16.0pt}.
+(fancyhdr)                \setlength{\headheight}{16.0pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.0pt}.
+
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 4.80005pt, for example:
+(fancyhdr)                \setlength{\footskip}{4.80005pt}.
 
 [16] (./Okudsuke/okudsuke.tex
 Underfull \hbox (badness 10000) in alignment at lines 19--19
@@ -1131,15 +1215,15 @@ LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: A7938E1B5F50C6509D638E843663437D;799.
+(rerunfilecheck)             Checksum: 0BC7DE6490DA25389BC454612F6471C1;522.
  ) 
 Here is how much of TeX's memory you used:
- 37104 strings out of 473836
- 757448 string characters out of 5731190
- 1151763 words of memory out of 5000000
- 59760 multiletter control sequences out of 15000+600000
+ 37103 strings out of 473836
+ 757303 string characters out of 5731190
+ 1151486 words of memory out of 5000000
+ 59765 multiletter control sequences out of 15000+600000
  629613 words of font info for 124 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 108i,13n,107p,682b,1424s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,13n,107p,684b,1424s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/main.dvi (23 pages, 77260 bytes).
+Output written on out/main.dvi (23 pages, 76928 bytes).
