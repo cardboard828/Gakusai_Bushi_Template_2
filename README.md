@@ -55,12 +55,12 @@ Table Of Contents (略してTOC) はいつも通り\tableofcontentsコマンド�
 
 ### 記事
 一人分の記事のtexファイルとその記事で使われている画像等が入ったフォルダをArticlesフォルダに入れてください。
-Articleフォルダ内のcombineフォルダに，記事と全体を繋ぐtexファイルをcombine_sample.texのように記述して，そのcombine_hogehoge.texファイルをmain.texで読み込んでください。
+Articleフォルダ内のcombineフォルダに，記事と全体を繋ぐtexファイルをcombine_sample.texのように記述して，そのcombine_sample.texファイルをmain.texで読み込んでください。
 
 また，参考文献はArticles/sankoubunken_template/sankoubunken_template.tex　のように記述してください。いつものthebibliographyの上下をこのテンプレのように挟んでください。
 
 また，Articleフォルダ内のarticles_style.texで本文の記事の体裁について記述しています。
-Headerフォルダのpart_title_2.texファイルを読み込むことで、ヘッダーに記事のタイトルと、その記事が第n部にあることをわかるようにしています。
+このarticles_style.tex内でHeaderフォルダのpart_title_2.texファイルを読み込むことで、ヘッダーに記事のタイトルと、その記事が第n部にあることをわかるようにしています。
 また，デフォルトではchapterは終わるごとに奇数ページ始まりになるのですが，それをやめてchapter終わり直後のページから次のchapterが始まるようにしています。
 
 また，白紙ページを挿入したくなった場合は（例えばPartを奇数ページ始まりにしたい場合）手動で\afterpage{\blankpage}と記述してください。
