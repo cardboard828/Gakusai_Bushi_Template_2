@@ -1,0 +1,16 @@
+
+
+\input{Header/section_subsection.tex}
+\titleformat{\chapter}[hang]{\mcfamily}{}{0pt}{
+  \begin{TTL}
+    \centering
+    {\LARGE #1}
+\end{TTL}
+}[\centerline{\shortstack{sampleの会\\理学部物理学科n年　ほげほげ}}]
+\phantomsection
+\addcontentsline{toc}{chapter}{サンプル3(デフォルト想定)}
+\chapter*{サンプル3(デフォルト想定)}
+\stepcounter{hoge}
+\input{Articles/sample3/sample3.tex}
+%図番号のリセット
+\setcounter{figure}{0}
