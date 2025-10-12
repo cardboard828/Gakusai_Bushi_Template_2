@@ -1,11 +1,14 @@
-# 部誌作成テンプレート
+# 部誌作成テンプレート2
 これはLaTeXで複数記事を集めた部誌的なものを作成するためのテンプレートです。
+Gakusai_bushi_templateの改良版となっております。
+最大の変更点は**ヘッダーの制御で悩まないようにしたこと**です。
+このテンプレートではヘッダーを常に第n部（part）、タイトル（chapter）、ページ数だけを表示させるようにしたことで、section構造の違いによらずどの記事についても一貫したヘッダーを適用できるようになっています。
 
 [サンプルpdf](out/main.pdf)
 
 ## 更新履歴
 
-*2025/10/12: タイトルページのみページ番号のフォントが違ってしまう不都合を修正、著者名の上に所属を記載できるよう改良、図番号が記事ごとにリセットされるよう改良、詳細はコミット履歴を参照
+*2025/10/12: Gakusai_bushi_templateを元に作成しました。2025年版の部誌の体裁に完全に一致しているはずです。
 
 ## 準備
 このテンプレートを使うには
@@ -44,7 +47,7 @@ Hajimeniフォルダの中にあるhajimeni.texをmain.texで読み込むこと�
 hajimeni.texの中身はchapter*扱いなので，章題を変更することで「はじめに」の部分を変更できます。
 frontmatter.texではじめにと目次の体裁を制御しています。
 デフォルトではmcfamilyで中央に表示するようにしています。
-また，この部分はヘッダーがページ番号になるようにしています。
+また，この部分は**ヘッダーがページ番号になる**ようにしています。
 
 ### 目次(TOC)
 Table Of Contents (略してTOC) はいつも通り\tableofcontentsコマンドで出力するのですが，その体裁を整えるためにTOCフォルダの中にあるTOC_style.texを読み込んでいます。
@@ -53,12 +56,11 @@ Table Of Contents (略してTOC) はいつも通り\tableofcontentsコマンド�
 ### 記事
 一人分の記事のtexファイルとその記事で使われている画像等が入ったフォルダをArticlesフォルダに入れてください。
 Articleフォルダ内のcombineフォルダに，記事と全体を繋ぐtexファイルをcombine_sample.texのように記述して，そのcombine_hogehoge.texファイルをmain.texで読み込んでください。
-本来，記事は少なくともsectionの構造をもつものとして体裁を整えていますが，**万が一sectionの構造すら持たない文章だけの記事の場合**はcombineフォルダ内のcombine_sanple.texのようにはじめに\input{Header/only_pages.tex}, 終わりに\input{Header/section_subsection.tex}を読み込むことを推奨します。
 
 また，参考文献はArticles/sankoubunken_template/sankoubunken_template.tex　のように記述してください。いつものthebibliographyの上下をこのテンプレのように挟んでください。
 
-また，Articleフォルダ内のarticles_style.texで記事の体裁について記述しています。
-sectionの番号を記事ごとにリセットするためのコードを元に定義しています。
+また，Articleフォルダ内のarticles_style.texで本文の記事の体裁について記述しています。
+Headerフォルダのpart_title_2.texファイルを読み込むことで、ヘッダーに記事のタイトルと、その記事が第n部にあることをわかるようにしています。
 また，デフォルトではchapterは終わるごとに奇数ページ始まりになるのですが，それをやめてchapter終わり直後のページから次のchapterが始まるようにしています。
 
 また，白紙ページを挿入したくなった場合は（例えばPartを奇数ページ始まりにしたい場合）手動で\afterpage{\blankpage}と記述してください。
